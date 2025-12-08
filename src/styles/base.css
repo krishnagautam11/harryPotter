@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    --bg: linear-gradient(135deg, #0a0e1a 0%, #1a1a2e 50%, #16213e 100%);
+    --gryffindor-red: #740001;
+    --gryffindor-gold: #d3a625;
+    --slytherin-green: #1a472a;
+    --lightGreen: #5ea376;
+    --darkGreen: #0b1f12;
+    --slytherin-silver: #aaaaaa;
+    --ravenclaw-blue: #0e1a40;
+    --ravenclaw-bronze: #946b2d;
+    --hufflepuff-yellow: #ffdb00;
+    --hufflepuff-black: #000000;
+    --parchment: #f5e9d4;
+    --white: #ffffff;
+    --dark-parchment: #e8d9b5;
+    --magic-purple: #8a2be2;
+    --sparkle-gold: #ffd700;
+    --spell-blue: #4169e1;
+}
+
+
+
+body {
+    font-family: "Lora", serif;
+    /* background: var(--bg); */
+    background: url("../images/bg.mp4");
+}
+
+ul {
+    list-style: none;
+}
+
+p {
+    font-size: 15px;
+    line-height: 2;
+}
